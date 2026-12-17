@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180">
+ <defs>
+  <linearGradient id="sea" x2=".2" y2="1"><stop stop-color="#a8ecff"/><stop offset="1" stop-color="#5fb5f3"/></linearGradient>
+  <clipPath id="clip"><circle cx="90" cy="78" r="52"/></clipPath>
+ </defs>
+ <ellipse cx="96" cy="158" rx="56" ry="8" fill="#9fccf4" opacity=".52"/>
+ <g stroke="#664a39" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5">
+   <path d="M84 137V148H98V133" fill="#cc8854"/>
+   <path d="M52 158Q53 145 67 144H114Q129 145 131 158Z" fill="#ffbc77"/>
+   <path d="M56 154H126" stroke="#e79853" stroke-width="3.1"/>
+   <path d="M115 19A64 64 0 1 0 149 103M90 78L121 12M90 78L59 143" stroke-width="11" fill="none"/>
+   <path d="M115 19A64 64 0 1 0 149 103M90 78L121 12M90 78L59 143" stroke-width="5" stroke="#ffcb6c" fill="none"/>
+   <circle cx="90" cy="78" r="52" fill="url(#sea)"/>
+   <g clip-path="url(#clip)" fill="#8cda7e" stroke="#51b893" stroke-width="2">
+    <path d="M29 60Q53 49 65 56Q70 60 71 65Q93 66 84 79L79 87Q68 91 68 99Q64 111 57 105L51 87Q31 86 29 60M62 32L67 40Q79 37 82 42Q80 50 89 54Q93 61 100 56Q103 54 111 64Q120 68 128 56L144 60V22H65M110 84Q103 80 100 88Q91 97 99 104L117 106L116 126L137 106L129 85Q126 90 119 86Z"/>
+    <path d="M85 29Q55 40 63 84Q73 115 104 131M92 27Q126 41 117 75Q112 115 84 131M47 50Q82 78 141 64M40 83Q82 110 137 94" stroke="#fff" stroke-width="1.7" fill="none" opacity=".48"/>
+    <path d="M55 53Q65 39 79 38" stroke="#fffcf0" stroke-width="5" fill="none"/>
+   </g>
+   <circle cx="90" cy="78" r="52" fill="none"/>
+   <path d="M18 80Q-8 119 61 112Q104 107 144 73" stroke="#3379ba" stroke-dasharray="5 7" stroke-width="3" fill="none"/>
+   <g transform="rotate(-33 143 64)">
+    <path d="M136 57L118 32L129 32L158 57M131 72L122 94H137L156 72" fill="#ffbc50"/>
+    <path d="M105 63L102 47H112L124 58H172Q187 58 187 68Q187 75 176 75H124Q106 74 105 63Z" fill="#fffdf9"/>
+    <path d="M170 65H180M133 65H134M144 65H145M155 65H156" stroke="#5398d8" stroke-width="4.8"/>
+    <path d="M106 67H117" stroke="#ff916a" stroke-width="4"/>
+   </g>
+ </g>
+ <path d="M25 23Q27 35 37 36Q27 38 25 50Q23 38 14 36Q23 35 25 23M165 101Q167 111 175 112Q167 114 165 124Q163 114 155 112Q163 111 165 101" fill="#ffd247" stroke="#ffb52c" stroke-width="1.2"/>
+</svg>

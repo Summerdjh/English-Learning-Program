@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="sky" x2=".8" y2=".2"><stop stop-color="#e6f8e3"/><stop offset=".75" stop-color="#d4f5ec"/><stop offset="1" stop-color="#c6f0ef"/></linearGradient>
+  <linearGradient id="hill" x2=".4" y2="1"><stop stop-color="#cdf194"/><stop offset="1" stop-color="#91db86"/></linearGradient>
+  <linearGradient id="hill2" x2="1" y2="0"><stop stop-color="#e3f8bf"/><stop offset=".38" stop-color="#c8efa3"/><stop offset="1" stop-color="#abe895"/></linearGradient>
+  <g id="cloud"><path d="M2 22Q-5 10 14 11C15-3 34-12 46 2C57-35 101-24 102 2Q119-6 124 11Q144 12 138 22Z" fill="#fffef8"/></g>
+  <g id="tree">
+   <path d="M-29 0C-62-36-15-98 1-98C23-98 58-23 29 0Z" fill="#7dce95"/>
+   <path d="M1-65V18M-15-48L1-32L16-46" stroke="#53ad7c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+   <path d="M-18-67L-21-61M12-59L15-55" stroke="#b0e89f" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g id="bush" fill="#95dfa1">
+   <path d="M-60 0Q-76-33-42-34Q-37-75-5-54Q18-68 31-44Q65-51 57-26Q87-20 62 0Z"/>
+   <path d="M-37-20L-33-25M-4-37L-8-43M29-26L33-32" stroke="#c8eb96" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g id="grass"><path d="M0 0l-4-6m11 5 3-9" fill="none" stroke="#77c771" stroke-width="3.4" stroke-linecap="round"/></g>
+  <g id="flower">
+    <path d="M0 0L-1 22M0 18Q10 3 14 11Q13 17 0 18M0 22Q-15 21-14 15Q-7 12 0 22" stroke="#68ba6c" stroke-width="3" stroke-linejoin="round" fill="#68ba6c"/>
+    <g fill="#fffefa"><circle cy="-7" r="5"/><circle cx="-6.6" cy="-2" r="5"/><circle cx="6.6" cy="-2" r="5"/><circle cx="4" cy="5" r="5"/><circle cx="-4" cy="5" r="5"/></g><circle r="4.5" fill="#ffbf39"/>
+  </g>
+ </defs>
+ <path d="M0 0H1200V300H0Z" fill="url(#sky)"/>
+ <g opacity=".87">
+   <use href="#cloud" transform="translate(1108 36) scale(1.3)"/><use href="#cloud" transform="translate(614 54) scale(.78)"/>
+   <use href="#cloud" transform="translate(423 158) scale(.7)"/><use href="#cloud" transform="translate(1015 115) scale(.5)"/>
+   <use href="#cloud" transform="translate(-65 22) scale(.85)"/>
+ </g>
+ <path d="M325 272Q450 175 541 201Q703 93 884 211Q1097 83 1200 142V300H325Z" fill="#b2ebca"/>
+ <path d="M344 268Q503 146 729 207Q821 168 910 191Q1017 115 1200 198V300H344Z" fill="#a5e6b8"/>
+ <use href="#tree" transform="translate(1130 209) scale(.92)"/><use href="#tree" transform="translate(1185 201) scale(1.24)"/>
+ <use href="#tree" transform="translate(670 208) scale(.68)"/><use href="#tree" transform="translate(626 217) scale(.45)"/>
+ <use href="#bush" x="1102" y="230"/><use href="#bush" x="1198" y="224"/><use href="#bush" x="732" y="217"/>
+ <path d="M0 230Q212 317 399 246T813 224Q1016 247 1200 177V300H0Z" fill="url(#hill2)"/>
+ <path d="M278 300Q484 241 617 274Q745 201 868 229Q1087 177 1200 214V300Z" fill="url(#hill)"/>
+ <path d="M506 208C624 224 688 244 609 262Q565 274 545 300H693C707 274 744 264 720 242Q702 226 506 208" fill="#fff0bc"/>
+ <path d="M0 267Q126 226 349 279T639 311H0Z" fill="#b4e993"/>
+ <path d="M0 298Q18 252 54 278Q86 244 111 275Q145 269 146 300M1091 300Q1094 268 1125 273Q1138 251 1159 259Q1159 226 1200 225V300" fill="#76cc87"/>
+ <use href="#flower" x="1129" y="258"/><use href="#flower" transform="translate(1176 260) rotate(20) scale(1.4)"/><use href="#flower" transform="translate(1099 220) scale(.65)"/>
+ <use href="#flower" transform="translate(485 252) rotate(-14) scale(.92)"/><use href="#flower" transform="translate(512 261) rotate(15) scale(.63)"/>
+ <use href="#flower" transform="translate(51 270) scale(.8)"/><use href="#flower" transform="translate(147 280) rotate(17) scale(1.12)"/><use href="#flower" transform="translate(225 264) scale(.65)"/>
+ <use href="#grass" x="410" y="259"/><use href="#grass" x="348" y="281"/><use href="#grass" x="558" y="232"/><use href="#grass" x="751" y="280"/><use href="#grass" x="1075" y="286"/><use href="#grass" x="1158" y="223"/>
+ <path d="M310 284l4-5m190-63 2-2m239 29 2-3m-3 49 3-1m432-70 2-1m-109 16 2-3M28 260l2-3m156 20 2-3" stroke="#fffade" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180">
+ <ellipse cx="99" cy="158" rx="66" ry="9" fill="#d6a28c" opacity=".32"/>
+ <g stroke="#67483b" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
+  <g transform="rotate(-8 85 112)">
+   <rect x="53" y="139" width="16" height="19" rx="7" fill="#855a4d"/>
+   <rect x="119" y="139" width="16" height="19" rx="7" fill="#855a4d"/>
+   <path d="M74 75V43Q74 38 79 38H109Q115 38 115 44V75" stroke-width="9" fill="none"/>
+   <path d="M74 75V43Q74 38 79 38H109Q115 38 115 44V75" stroke-width="3" stroke="#fff6e5" fill="none"/>
+   <rect x="73" y="33" width="42" height="12" rx="6" fill="#8b5e4e"/>
+   <rect x="32" y="64" width="123" height="83" rx="17" fill="#ef7959"/>
+   <rect x="32" y="64" width="109" height="83" rx="17" fill="#ff9e7a"/>
+   <path stroke="#ffcc9f" stroke-width="4" d="M40 91V81Q40 73 50 73H92" fill="none"/>
+   <rect x="53" y="64" width="13" height="83" rx="3" fill="#ffda78" stroke-width="2.8"/>
+   <rect x="110" y="64" width="13" height="83" rx="3" fill="#ffda78" stroke-width="2.8"/>
+   <rect x="50" y="99" width="18" height="15" rx="3" fill="#ffe893" stroke-width="2.8"/>
+   <rect x="108" y="99" width="18" height="15" rx="3" fill="#ffe893" stroke-width="2.8"/>
+   <path d="M87 86C80 75 66 88 87 101C108 87 95 76 87 86Z" fill="#ff6b64" stroke="#fffcef" stroke-width="3"/>
+   <g transform="rotate(24 90 123)">
+    <rect x="75" y="109" width="30" height="22" fill="#8bdbef" stroke="#fffcef" rx="3"/>
+    <path d="M78 126L85 118L90 123L95 117L102 126Z" fill="#50b889" stroke="#50b889" stroke-width="2"/>
+    <circle cx="85" cy="115" r="3" fill="#ffe993" stroke="none"/>
+   </g>
+  </g>
+  <g transform="rotate(10 145 54)">
+   <path d="M122 66C95 57 104 16 142 16C192 16 197 62 155 69H143L122 80L126 67Z" fill="#fffdf6"/>
+   <path d="M128 35V53M128 44H140M140 35V53M150 42V53M150 34V35M161 34V45M161 52V53" fill="none" stroke-width="5.2"/>
+  </g>
+ </g>
+ <path d="M30 30Q31 41 42 43Q31 45 30 57Q28 45 18 43Q28 41 30 30M174 94Q176 105 185 106Q176 108 174 119Q172 108 163 106Q172 105 174 94" fill="#ffbf36" stroke="#ef9e32" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "pages": [
+    { "path": "pages/home/index", "style": { "navigationBarTitleText": "芽芽英语" } },
+    { "path": "pages/road/index", "style": { "navigationBarTitleText": "学习路线" } },
+    { "path": "pages/library/index", "style": { "navigationBarTitleText": "资料库" } },
+    { "path": "pages/profile/index", "style": { "navigationBarTitleText": "我的学习" } }
+  ],
+  "subPackages": [
+    { "root": "cet", "pages": [{ "path": "lesson", "style": { "navigationBarTitleText": "大学四六级" } }] },
+    { "root": "global", "pages": [{ "path": "lesson", "style": { "navigationBarTitleText": "雅思托福" } }] },
+    { "root": "life", "pages": [{ "path": "lesson", "style": { "navigationBarTitleText": "零基础口语" } }] }
+  ],
+  "globalStyle": {
+    "navigationStyle": "custom",
+    "backgroundColor": "#f8faf7",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black"
+  }
+}

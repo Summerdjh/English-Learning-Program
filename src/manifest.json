@@ -1,0 +1,27 @@
+{
+  "name": "芽芽英语",
+  "appid": "__UNI__YAYAEN",
+  "description": "四六级、雅思托福和零基础出国英语学习路线",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "uniStatistics": { "enable": false },
+  "mp-weixin": {
+    "appid": "touristappid",
+    "setting": {
+      "es6": true,
+      "postcss": true,
+      "minified": true,
+      "urlCheck": true
+    },
+    "usingComponents": true,
+    "lazyCodeLoading": "requiredComponents"
+  },
+  "h5": {
+    "title": "芽芽英语",
+    "router": { "mode": "hash" },
+    "rpxCalcMaxDeviceWidth": 600,
+    "rpxCalcBaseDeviceWidth": 375
+  },
+  "vueVersion": "3"
+}
